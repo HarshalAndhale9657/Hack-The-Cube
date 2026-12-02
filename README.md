@@ -11,7 +11,7 @@ A single-page Next.js site built from section components in `src/components/bloc
 - Hero with an interactive 3D cube, countdown timer, and stat counters
 - About, event timeline, tracks and problem statements, prize podium
 - Speakers, sponsors, organising team, college leadership, venue, FAQ, gallery, trailer video
-- **Registration form** (`/register`): multi-step, individual or team (2-4 members), submits to a Google Apps Script endpoint
+- **Registration form** (`/register`): multi-step, individual or team (max team size 4 in `site-config.ts`), submits to a Google Apps Script endpoint; it also calls `/api/send-email`, which has no route in this repository
 - **Cube Concierge**: a chat widget that answers event questions with an offline, client-side intent matcher (regex and fuzzy matching over a fixed set of intents; no network call at the current tip)
 - SEO files: `robots.ts`, `sitemap.ts`, a dynamic Open Graph image route (`/api/og`)
 
