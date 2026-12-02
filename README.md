@@ -2,7 +2,7 @@
 
 Website for **Hack the Cube 2026**, a 24-hour hackathon organised by the CSI Student Chapter at Dr. D. Y. Patil Institute of Technology, Pimpri, Pune (event dates in the code: 4-5 October 2026). This repository is the event's site, not a hackathon entry.
 
-**Team project.** Commits: [@ThatAnacondaGuy](https://github.com/ThatAnacondaGuy) 32, [@MohitMulik](https://github.com/MohitMulik) 6, [@HarshalAndhale9657](https://github.com/HarshalAndhale9657) 5. The registration flow and the chatbot were written mainly by ThatAnacondaGuy; Mohit Mulik worked on layout, navbar, gallery and domain graphics; Harshal Andhale contributed UI polish and speaker content.
+**Team project** by [@ThatAnacondaGuy](https://github.com/ThatAnacondaGuy), [@MohitMulik](https://github.com/MohitMulik) and [@HarshalAndhale9657](https://github.com/HarshalAndhale9657). The registration flow and the chatbot were written mainly by ThatAnacondaGuy; Mohit Mulik worked on layout, navbar, gallery and domain graphics; Harshal Andhale contributed UI polish and speaker content.
 
 ## What the site contains
 
